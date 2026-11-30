@@ -1,0 +1,4 @@
+# EfficientNet-B0, no colour fix, seed 0, no TTA; Kaggle run log version 2 (27 Nov 2026)
+training_data,train_images,isic2019_test,ham10000,pad_ufes_20
+overlap_removed,10181,0.875,0.819,0.739
+overlap_kept_leaky,17185,0.908,0.952,0.865
