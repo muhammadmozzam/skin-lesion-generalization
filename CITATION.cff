@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Skin lesion classifiers across hospitals: cross-dataset accuracy, calibration and data leakage"
+type: software
+authors:
+  - family-names: Mozzam
+    given-names: Muhammad
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0008-1075-8778"
+repository-code: "https://github.com/muhammadmozzam/skin-lesion-generalization"
+license: MIT
+keywords: [skin cancer, domain shift, calibration, data leakage, deep learning]

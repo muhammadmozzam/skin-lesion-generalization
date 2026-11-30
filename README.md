@@ -80,9 +80,16 @@ Models are most over-confident on the smartphone photos. Temperature scaling usu
 (e.g. DeiT-Small + Shades-of-Gray, seed 1: 0.231 → 0.089) but PAD-UFES-20 ECE often stayed above 0.10,
 and on HAM10000 it made calibration worse more often than better. A temperature fitted on the training hospital does not transfer reliably.
 
-### Raw numbers
-Per-run metrics (AUC, balanced accuracy, F1, ECE, with and without test-time augmentation) are printed in the
-Kaggle run log and saved by `src/summarize.py` and `src/calibrate.py` to `results/`.
+### Result files
+- [`results/summary_auc.csv`](results/summary_auc.csv): AUC per model, fix and test set, with and without TTA
+- [`results/leakage_ablation.csv`](results/leakage_ablation.csv): overlap removed vs kept
+- [`results/calibration_ece.csv`](results/calibration_ece.csv): ECE before and after temperature scaling, all 18 runs
+
+These tables are copied from the outputs of `src/summarize.py` and `src/calibrate.py` in the Kaggle run log of 27 Nov 2026.
+
+## Paper
+**When the hospital changes: cross-dataset accuracy, calibration and data leakage in lightweight skin lesion classifiers.**
+M. Mozzam, 2026. Preprint, Zenodo. _DOI will be added here when it is posted (December 2026)._
 
 ## How to run
 Data is **not** included. Download each dataset from its official source and accept its licence:
@@ -125,10 +132,11 @@ results/       metrics tables and figures (no images, no weights)
 |---|---|
 | 26 Nov 2026 | Version 1 run: EfficientNet-B0 and ResNet-50, seed 0. Fixed a half-precision overflow that produced NaN predictions on a few images; added resume support so finished runs are not retrained. |
 | 27 Nov 2026 | Version 2 run: added DeiT-Small, seed 1 for every setting, the leakage test and temperature-scaling calibration. Results above. |
-| Next | Same-size leakage control, Grad-CAM figures, ONNX export and the Hugging Face demo. Paper preprint in preparation. |
+| 30 Nov 2026 | Added result tables and a citation file; paper written (see Paper above). |
+| Next | Post the preprint; same-size leakage control, Grad-CAM figures, ONNX export and the Hugging Face demo. |
 
 ## Citation
-_Added once the preprint is online._
+See [`CITATION.cff`](CITATION.cff). The preprint DOI will be added here once it is online.
 
 ## Acknowledgements
 Please cite the dataset papers: ISIC 2019 (Tschandl et al. 2018; Codella et al. 2017;
