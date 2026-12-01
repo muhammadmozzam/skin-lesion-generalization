@@ -1,5 +1,7 @@
 # How well do lightweight skin lesion classifiers generalize?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24711803.svg)](https://doi.org/10.5281/zenodo.24711803)
+
 A cross-dataset study of accuracy, calibration and simple fixes for skin cancer detection.
 Models are trained on one source (ISIC 2019 dermoscopy) and tested, without retraining,
 on images from other hospitals and devices (HAM10000, PAD-UFES-20 smartphone photos).
@@ -89,7 +91,7 @@ These tables are copied from the outputs of `src/summarize.py` and `src/calibrat
 
 ## Paper
 **When the hospital changes: cross-dataset accuracy, calibration and data leakage in lightweight skin lesion classifiers.**
-M. Mozzam, 2026. Preprint, Zenodo. _DOI will be added here when it is posted (December 2026)._
+M. Mozzam, 2026. Preprint (not peer reviewed), Zenodo. DOI: [10.5281/zenodo.24711803](https://doi.org/10.5281/zenodo.24711803)
 
 ## How to run
 Data is **not** included. Download each dataset from its official source and accept its licence:
@@ -133,10 +135,25 @@ results/       metrics tables and figures (no images, no weights)
 | 26 Nov 2026 | Version 1 run: EfficientNet-B0 and ResNet-50, seed 0. Fixed a half-precision overflow that produced NaN predictions on a few images; added resume support so finished runs are not retrained. |
 | 27 Nov 2026 | Version 2 run: added DeiT-Small, seed 1 for every setting, the leakage test and temperature-scaling calibration. Results above. |
 | 30 Nov 2026 | Added result tables and a citation file; paper written (see Paper above). |
-| Next | Post the preprint; same-size leakage control, Grad-CAM figures, ONNX export and the Hugging Face demo. |
+| 1 Dec 2026 | Preprint published on Zenodo: [10.5281/zenodo.24711803](https://doi.org/10.5281/zenodo.24711803). |
+| Next | Same-size leakage control, Grad-CAM figures, ONNX export and the Hugging Face demo. |
 
 ## Citation
-See [`CITATION.cff`](CITATION.cff). The preprint DOI will be added here once it is online.
+If you use this work, please cite the preprint:
+
+```bibtex
+@misc{mozzam2026hospital,
+  author    = {Mozzam, Muhammad},
+  title     = {When the hospital changes: cross-dataset accuracy, calibration and data leakage in lightweight skin lesion classifiers},
+  year      = {2026},
+  publisher = {Zenodo},
+  note      = {Preprint},
+  doi       = {10.5281/zenodo.24711803},
+  url       = {https://doi.org/10.5281/zenodo.24711803}
+}
+```
+
+See also [`CITATION.cff`](CITATION.cff).
 
 ## Acknowledgements
 Please cite the dataset papers: ISIC 2019 (Tschandl et al. 2018; Codella et al. 2017;

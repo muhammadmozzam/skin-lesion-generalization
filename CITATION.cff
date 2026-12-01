@@ -10,3 +10,18 @@ authors:
 repository-code: "https://github.com/muhammadmozzam/skin-lesion-generalization"
 license: MIT
 keywords: [skin cancer, domain shift, calibration, data leakage, deep learning]
+preferred-citation:
+  type: article
+  title: "When the hospital changes: cross-dataset accuracy, calibration and data leakage in lightweight skin lesion classifiers"
+  authors:
+    - family-names: Mozzam
+      given-names: Muhammad
+      affiliation: Independent Researcher
+      orcid: "https://orcid.org/0009-0008-1075-8778"
+  year: 2026
+  month: 12
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.24711803"
+  url: "https://doi.org/10.5281/zenodo.24711803"
+  notes: "Preprint, not peer reviewed"
